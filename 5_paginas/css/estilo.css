@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;700&display=swap");
+
+body {
+  margin: 8px;
+  text-align: center;
+  font-family: "Barlow Semi Condensed", "Arial Narrow", sans-serif;
+  background: #dfb976 url("../images/fondo.jpg") center / cover no-repeat fixed;
+  overflow: hidden;
+}
+
+h1 {
+  margin: 0.67em 0;
+  padding: 0.1em 0;
+  color: white;
+  background-color: #c6c7c9;
+  border-left: 10px solid #fb5543;
+}
+
+img {
+  width: 520px;
+  height: 413px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 160px);
+  object-fit: contain;
+  vertical-align: middle;
+  background-color: #211911;
+  border: 5px solid black;
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px #463321;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+  line-height: 1.8;
+}
+
+li {
+  display: inline;
+  padding: 2px;
+  border: 1px solid #30211a;
+  white-space: nowrap;
+}
